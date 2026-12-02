@@ -1,10 +1,10 @@
 pre-commit:
   commands:
     typecheck:
-      run: yarn typecheck
+      run: pnpm typecheck
     format:
-      run: yarn format
+      run: pnpm format
     lint:
-      run: yarn lint
+      run: pnpm lint
     test:
-      run: yarn test
+      run: pnpm test
