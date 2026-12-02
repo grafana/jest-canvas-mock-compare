@@ -8,6 +8,8 @@ This project is licensed under the [Apache License, Version 2.0](https://www.apa
 
 ## Development setup
 
+Install [mise](https://mise.jdx.dev/getting-started.html), then run `mise trust` and `mise install` to install the versions pinned in `mise.toml`. Activate mise in your shell, or prefix commands with `mise exec --`. The Node pin matches `.nvmrc`; the pnpm pin matches `packageManager` in `package.json`.
+
 - [Node.js](https://nodejs.org/) 20 or newer
 - [pnpm](https://pnpm.io/) 10 (see `packageManager` in the root `package.json`)
 

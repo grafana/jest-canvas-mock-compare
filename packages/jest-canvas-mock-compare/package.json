@@ -83,6 +83,7 @@
   "devDependencies": {
     "@types/jest": "30.0.0",
     "@types/node": "25.6.0",
+    "expect": "30.3.0",
     "jest": "30.3.0",
     "jest-canvas-mock": "2.5.8",
     "jest-snapshot": "30.3.0",
