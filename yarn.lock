@@ -4372,7 +4372,6 @@ __metadata:
     tsup: "npm:8.5.1"
     typescript: "npm:6.0.3"
   peerDependencies:
-    expect: ">=29"
     jest: ">=29"
     jest-canvas-mock: ">=2.5"
     jest-snapshot: ">=29"

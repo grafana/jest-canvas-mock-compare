@@ -1,4 +1,4 @@
-import { type MatcherContext } from 'expect';
+import type { MatcherContext } from 'expect';
 import { type CanvasRenderingContext2DEvent } from 'jest-canvas-mock';
 import { type Context, toMatchSnapshot } from 'jest-snapshot';
 import { mkdirSync, writeFileSync } from 'node:fs';
