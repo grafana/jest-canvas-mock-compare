@@ -20,7 +20,8 @@
     "test": "yarn workspace jest-canvas-mock-compare test && yarn workspace jest-canvas-mock-compare-viewer test",
     "demo:install": "yarn --cwd demo install",
     "demo:test": "yarn --cwd demo test",
-    "demo:viewer": "yarn --cwd demo viewer"
+    "demo:viewer": "yarn --cwd demo viewer",
+    "test:packed": "node scripts/test-packed-consumer.mjs"
   },
   "devDependencies": {
     "@changesets/cli": "2.29.8",
