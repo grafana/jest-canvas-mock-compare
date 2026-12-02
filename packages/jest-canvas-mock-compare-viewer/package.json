@@ -36,7 +36,7 @@
     "typecheck": "tsc -p tsconfig.app.json --noEmit && tsc -p tsconfig.node.json --noEmit",
     "lint": "eslint src",
     "test": "jest --config jest.config.cjs",
-    "prepublishOnly": "yarn run build && yarn run test"
+    "prepublishOnly": "pnpm run build && pnpm run test"
   },
   "dependencies": {
     "connect": "3.7.0",
@@ -74,6 +74,5 @@
   "publishConfig": {
     "access": "public",
     "provenance": true
-  },
-  "packageManager": "yarn@4.11.0"
+  }
 }

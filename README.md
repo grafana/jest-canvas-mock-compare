@@ -21,7 +21,7 @@ npm install --save-dev jest-canvas-mock-compare
 or
 
 ```bash
-yarn add --D jest-canvas-mock-compare
+pnpm add --D jest-canvas-mock-compare
 ```
 
 Register matchers once [in Jest setup file](https://jestjs.io/docs/configuration):
@@ -55,7 +55,7 @@ Open the URL printed in the test output (it includes `file=` and **`payloadRoot=
 
 ### Sandbox / examples
 
-Runnable example (standalone Yarn project under **[`demo/`](./demo)**): install with `yarn demo:install`, then `yarn demo:test` or `yarn demo:viewer`. The viewer package still
+Runnable example (standalone Yarn project under **[`demo/`](./demo)**): install with `pnpm demo:install`, then `pnpm demo:test` or `pnpm demo:viewer`. The viewer package still
 has its own **[`example.test.tsx`](packages/jest-canvas-mock-compare-viewer/src/example.test.tsx)** for package-local
 checks.
 
@@ -84,12 +84,12 @@ or debugging).
 
 From the repository root:
 
-- `yarn install`
-- `yarn test` — tests in matcher and viewer workspaces
-- `yarn demo:install` — install dependencies for [`demo/`](./demo) (once per clone or after demo dep changes)
-- `yarn demo:test` — Jest sandbox under [`demo/`](./demo)
-- `yarn build` — build matcher and viewer
-- `yarn dev` — run the viewer Vite dev app
+- `pnpm install`
+- `pnpm test` — tests in matcher and viewer workspaces
+- `pnpm demo:install` — install dependencies for [`demo/`](./demo) (once per clone or after demo dep changes)
+- `pnpm demo:test` — Jest sandbox under [`demo/`](./demo)
+- `pnpm build` — build matcher and viewer
+- `pnpm dev` — run the viewer Vite dev app
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for workflows, releases, and how to report issues.
 

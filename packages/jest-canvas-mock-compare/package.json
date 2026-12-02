@@ -58,7 +58,7 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint src",
     "test": "jest --config jest.config.cjs",
-    "prepublishOnly": "yarn run build && yarn run test"
+    "prepublishOnly": "pnpm run build && pnpm run test"
   },
   "peerDependencies": {
     "jest": ">=29",

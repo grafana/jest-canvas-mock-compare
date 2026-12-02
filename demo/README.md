@@ -12,17 +12,17 @@ From **this directory**:
 yarn install
 ```
 
-From the **repository root** (optional shortcut after root `yarn install`):
+From the **repository root** (optional shortcut after root `pnpm install`):
 
 ```bash
-yarn demo:install
+pnpm demo:install
 ```
 
-Build the matcher and viewer packages first if you have not already (`yarn build` from the repo root), so `file:` installs see up-to-date `dist/` outputs.
+Build the matcher and viewer packages first if you have not already (`pnpm build` from the repo root), so `file:` installs see up-to-date `dist/` outputs.
 
 ## Run tests
 
-From **`demo/`** (or `yarn demo:test` from the repo root):
+From **`demo/`** (or `pnpm demo:test` from the repo root):
 
 ```bash
 yarn test
@@ -32,7 +32,7 @@ Writes payloads under **`demo/.jest-canvas-mock-compare/`**.
 
 ## Open the viewer
 
-From **`demo/`** (or `yarn demo:viewer` from the repo root):
+From **`demo/`** (or `pnpm demo:viewer` from the repo root):
 
 ```bash
 yarn viewer
