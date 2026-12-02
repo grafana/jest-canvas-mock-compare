@@ -1,7 +1,6 @@
 packages:
   - 'packages/*'
 
-linkWorkspacePackages: true
 onlyBuiltDependencies:
   - esbuild
   - lefthook

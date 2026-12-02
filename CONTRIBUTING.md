@@ -27,6 +27,8 @@ pnpm typecheck
 
 Run workspace-specific scripts with `pnpm --filter <package-name> <script>` for packages under `packages/*`.
 
+Internal package dependencies use `workspace:*` so pnpm always resolves them locally. When packing or publishing, pnpm replaces this with the exact workspace package version.
+
 ## Pull requests
 
 - Keep changes focused and match existing style (formatting, naming, test patterns).

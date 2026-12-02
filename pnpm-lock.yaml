@@ -105,7 +105,7 @@ importers:
         specifier: 3.7.0
         version: 3.7.0
       jest-canvas-mock-compare:
-        specifier: 0.1.1
+        specifier: workspace:*
         version: link:../jest-canvas-mock-compare
       json-diff-kit:
         specifier: 1.0.35
