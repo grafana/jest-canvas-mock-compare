@@ -6,5 +6,3 @@ coverage
 *.snap
 pnpm-lock.yaml
 yarn.lock
-
-pnpm-lock.yaml
