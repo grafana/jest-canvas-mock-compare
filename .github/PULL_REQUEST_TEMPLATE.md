@@ -5,7 +5,7 @@ Briefly describe the change and why it is needed.
 ## Checklist
 
 - [ ] Tests and/or type checks updated when behavior changes
-- [ ] `yarn test`, `yarn build`, `yarn lint`, and `yarn typecheck` pass locally
+- [ ] `pnpm test`, `pnpm build`, `pnpm lint`, and `pnpm typecheck` pass locally
 - [ ] `CHANGELOG.md` updated for user-visible changes in the affected package(s)
 - [ ] License headers or third-party notices updated if required
 

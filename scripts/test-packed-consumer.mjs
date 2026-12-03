@@ -10,7 +10,7 @@ const run = (cmd, args, cwd) =>
   execFileSync(cmd, args, { cwd, encoding: 'utf8', env: { ...process.env, NODE_PATH: '' } });
 try {
   const source = resolve('packages/jest-canvas-mock-compare');
-  run('yarn', ['workspace', 'jest-canvas-mock-compare', 'build'], process.cwd());
+  run('pnpm', ['--filter', 'jest-canvas-mock-compare', 'build'], process.cwd());
   for (const version of ['29.7.0', '30.3.0']) {
     for (const fixed of [false, true]) {
       const dir = join(temp, `${version}-${fixed}`);
