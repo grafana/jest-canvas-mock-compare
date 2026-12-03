@@ -17,7 +17,8 @@
     "test": "pnpm --filter jest-canvas-mock-compare test && pnpm --filter jest-canvas-mock-compare-viewer test",
     "demo:install": "cd demo && yarn install",
     "demo:test": "cd demo && yarn test",
-    "demo:viewer": "cd demo && yarn viewer"
+    "demo:viewer": "cd demo && yarn viewer",
+    "test:packed": "node scripts/test-packed-consumer.mjs"
   },
   "devDependencies": {
     "@changesets/cli": "2.29.8",

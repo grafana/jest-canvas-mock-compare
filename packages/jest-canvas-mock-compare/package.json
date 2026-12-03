@@ -54,7 +54,7 @@
     "visual-regression"
   ],
   "scripts": {
-    "build": "tsup src/index.ts src/constants.ts --format esm,cjs --dts --clean --tsconfig tsconfig.tsup.json --external jest --external jest-canvas-mock --external jest-snapshot --external expect",
+    "build": "tsup src/index.ts src/constants.ts --format esm,cjs --dts --clean --tsconfig tsconfig.tsup.json --external jest --external jest-canvas-mock --external jest-snapshot",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src",
     "test": "jest --config jest.config.cjs",
