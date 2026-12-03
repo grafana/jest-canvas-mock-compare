@@ -3,7 +3,7 @@
   "repository": "github:grafana/jest-canvas-mock-compare",
   "name": "jest-canvas-mock-compare-monorepo",
   "type": "module",
-  "packageManager": "pnpm@10.11.0",
+  "packageManager": "pnpm@10.34.5",
   "scripts": {
     "changeset": "changeset",
     "prepare": "lefthook install",
